@@ -8,6 +8,23 @@ Private by design, offline-first, built to help people.
 A collection of open-source projects, maintained by one software architect in Italy.
 Not a company. No telemetry, no cloud requirement.
 
+## Projects
+
+<table>
+  <tr>
+    <td><a href="https://nekobits.it/blog/neko-circle/"><img src="https://raw.githubusercontent.com/nekobits-org/.github/main/profile/icons/neko-circle.svg" alt="" width="64" height="64"></a></td>
+    <td><a href="https://nekobits.it/blog/neko-circle/"><b>neko circle</b></a><br>A small device with tools and games for the hard moments of people living with autism, ADHD, OCD or anxiety. Just started.</td>
+  </tr>
+  <tr>
+    <td><a href="https://nekobits.it/blog/neko-lens/"><img src="https://raw.githubusercontent.com/nekobits-org/.github/main/profile/icons/neko-lens.svg" alt="" width="64" height="64"></a></td>
+    <td><a href="https://nekobits.it/blog/neko-lens/"><b>neko lens</b></a><br>A magnifier that reads the text on board and writes it again, large, one line at a time. For low vision, with no network.</td>
+  </tr>
+  <tr>
+    <td><a href="https://nekobits.it/blog/neko-duck/"><img src="https://raw.githubusercontent.com/nekobits-org/.github/main/profile/icons/neko-duck.svg" alt="" width="64" height="64"></a></td>
+    <td><a href="https://nekobits.it/blog/neko-duck/"><b>neko duck</b></a><br>The expressive part of a robot duck: it sees, listens, speaks and writes. For families, older people and nerds.</td>
+  </tr>
+</table>
+
 ## Focus
 
 - On-device AI on ESP32-S3 / ESP32-P4
