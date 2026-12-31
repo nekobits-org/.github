@@ -13,7 +13,7 @@ Not a company. No telemetry, no cloud requirement.
 <table>
   <tr>
     <td><a href="https://nekobits.it/blog/neko-circle/"><img src="https://raw.githubusercontent.com/nekobits-org/.github/main/profile/icons/neko-circle.svg" alt="" width="64" height="64"></a></td>
-    <td><a href="https://nekobits.it/blog/neko-circle/"><b>neko circle</b></a><br>A small device with tools and games for the hard moments of people living with autism, ADHD, OCD or anxiety. Just started.</td>
+    <td><a href="https://nekobits.it/blog/neko-circle/"><b>neko circle</b></a><br>Fidget tools, games and small apps for people living with autism, ADHD, OCD or anxiety, on devices already on the market. Just started.</td>
   </tr>
   <tr>
     <td><a href="https://nekobits.it/blog/neko-lens/"><img src="https://raw.githubusercontent.com/nekobits-org/.github/main/profile/icons/neko-lens.svg" alt="" width="64" height="64"></a></td>
